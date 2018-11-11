@@ -1,6 +1,6 @@
 ## `ByteArrayAllocator`
 
-ByteArrayAllocator class
+UnsafeByteArrayAllocator class
 ```csharp
 public class Exomia.Native.ByteArrayAllocator
     : IDisposable
@@ -11,9 +11,45 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Byte*` | Allocate(`Int32` length) | Allocate a new byte array | 
+| `Byte*` | Allocate() | Allocate a new byte array | 
 | `void` | Dispose() |  | 
 | `void` | Free(`Byte*` ptr) | free a byte array | 
+
+
+## `ByteArrayPoolAllocator`
+
+UnsafeByteArrayAllocator2 class
+```csharp
+public class Exomia.Native.ByteArrayPoolAllocator
+    : IDisposable
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Byte*` | Allocate(`Int32` size) | Allocate a new byte array | 
+| `void` | Dispose() |  | 
+| `void` | Free(`Byte*` ptr, `Int32` size) | free a byte array | 
+
+
+## `ByteArrayPoolAllocator2`
+
+UnsafeByteArrayAllocator2 class
+```csharp
+public class Exomia.Native.ByteArrayPoolAllocator2
+    : IDisposable
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Byte*` | Allocate(`Int32` size) | Allocate a new byte array | 
+| `void` | Dispose() |  | 
+| `void` | Free(`Byte*` ptr, `Int32` size) | free a byte array | 
 
 
 ## `Debugger`
