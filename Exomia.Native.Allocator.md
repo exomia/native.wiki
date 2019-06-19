@@ -13,6 +13,7 @@ Methods
 | --- | --- | --- | 
 | `Byte*` | Allocate() | Allocate a new byte array. | 
 | `void` | Dispose() | Releases the unmanaged resources used by the Exomia.Native.Allocator.ByteArrayAllocator  and optionally releases the managed resources. | 
+| `void` | Finalize() |  | 
 | `void` | Free(`Byte*` ptr) | free a byte array. | 
 
 
@@ -31,6 +32,7 @@ Methods
 | --- | --- | --- | 
 | `Byte*` | Allocate(`Int32` size) | Allocate a new byte array. | 
 | `void` | Dispose() | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPool2Allocator and optionally releases the managed  resources. | 
+| `void` | Finalize() |  | 
 | `void` | Free(`Byte*` ptr, `Int32` size) | free a byte array. | 
 
 
@@ -49,6 +51,7 @@ Methods
 | --- | --- | --- | 
 | `Byte*` | Allocate(`Int32` size) | Allocate a new byte array. | 
 | `void` | Dispose() | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPoolAllocator and optionally releases the managed  resources. | 
+| `void` | Finalize() |  | 
 | `void` | Free(`Byte*` ptr, `Int32` size) | free a byte array. | 
 
 
