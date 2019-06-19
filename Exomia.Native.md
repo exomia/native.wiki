@@ -70,6 +70,6 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `void` | Dispose() | Releases the unmanaged resources used by the Exomia.Native.String and optionally releases  the managed resources. | 
-| `void` | Finalize() | inheritdoc | 
+| `void` | Finalize() |  | 
 
 
