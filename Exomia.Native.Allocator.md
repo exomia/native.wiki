@@ -9,18 +9,19 @@ public class Exomia.Native.Allocator.ByteArrayAllocator
 
 Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ByteArrayAllocator(`Int32` size, `Byte` capacity = 64) | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class. | 
+| Type | Name | Summary |
+| --- | --- | --- |
+| `.ctor` | <details><summary>ByteArrayAllocator(`Int32` size, `Byte` capacity = 64)</summary><ul><li>size - size.</li><li>capacity - (Optional) capacity.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class. |
 
 
 Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte*` | Allocate() | Allocate a new byte array. | 
-| `void` | Dispose() | Releases the unmanaged resources used by the Exomia.Native.Allocator.ByteArrayAllocator  and optionally releases the managed resources. | 
-| `void` | Free(`Byte*` ptr) | free a byte array. | 
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Byte*` | Allocate() | Allocate a new byte array. |
+| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to
+                release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.Allocator.ByteArrayAllocator  and optionally releases the managed resources. |
+| `void` | <details><summary>Free(`Byte*` ptr)</summary><ul><li>ptr - [in,out] ptr.</li></ul></details> | free a byte array. |
 
 
 ## `ByteArrayPool2Allocator`
@@ -34,18 +35,19 @@ public class Exomia.Native.Allocator.ByteArrayPool2Allocator
 
 Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ByteArrayPool2Allocator(`Byte[]` bucketCapacity, `Int32` shift) | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class. | 
+| Type | Name | Summary |
+| --- | --- | --- |
+| `.ctor` | <details><summary>ByteArrayPool2Allocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><ul><li>bucketCapacity - bucketCapacity.</li><li>shift - shift.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class. |
 
 
 Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte*` | Allocate(`Int32` size) | Allocate a new byte array. | 
-| `void` | Dispose() | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPool2Allocator and optionally releases the managed  resources. | 
-| `void` | Free(`Byte*` ptr, `Int32` size) | free a byte array. | 
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Byte*` | <details><summary>Allocate(`Int32` size)</summary><ul><li>size - size to allocate.</li></ul></details> | Allocate a new byte array. |
+| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to
+                release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPool2Allocator and optionally releases the managed  resources. |
+| `void` | <details><summary>Free(`Byte*` ptr, `Int32` size)</summary><ul><li>ptr - [in,out] ptr.</li><li>size - size of ptr.</li></ul></details> | free a byte array. |
 
 
 ## `ByteArrayPoolAllocator`
@@ -59,17 +61,18 @@ public class Exomia.Native.Allocator.ByteArrayPoolAllocator
 
 Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ByteArrayPoolAllocator(`Byte[]` bucketCapacity, `Int32` shift) | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class. | 
+| Type | Name | Summary |
+| --- | --- | --- |
+| `.ctor` | <details><summary>ByteArrayPoolAllocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><ul><li>bucketCapacity - bucketCapacity.</li><li>shift - shift.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class. |
 
 
 Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte*` | Allocate(`Int32` size) | Allocate a new byte array. | 
-| `void` | Dispose() | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPoolAllocator and optionally releases the managed  resources. | 
-| `void` | Free(`Byte*` ptr, `Int32` size) | free a byte array. | 
+| Type | Name | Summary |
+| --- | --- | --- |
+| `Byte*` | <details><summary>Allocate(`Int32` size)</summary><ul><li>size - size to allocate.</li></ul></details> | Allocate a new byte array. |
+| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to
+                release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPoolAllocator and optionally releases the managed  resources. |
+| `void` | <details><summary>Free(`Byte*` ptr, `Int32` size)</summary><ul><li>ptr - [in,out] ptr.</li><li>size - size of ptr.</li></ul></details> | free a byte array. |
 
 
