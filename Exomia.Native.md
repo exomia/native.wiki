@@ -21,7 +21,7 @@ public static class Exomia.Native.Diagnostic
 
 ## Static Methods
 
-<details><summary><code>Boolean</code> GetSystemTimes(<code>FILETIME&</code> lpIdleTime, <code>FILETIME&</code> lpKernelTime, <code>FILETIME&</code> lpUserTime)</summary><h3>Summary:</h3><p>[](https://msdn.microsoft.com/en-us/library/ms724400(VS.85).aspx)</p><h3>Parameter:</h3><p><ul><li><code>lpIdleTime</code> - [out] The idle time.</li><li><code>lpKernelTime</code> - [out] The kernel time.</li><li><code>lpUserTime</code> - [out] The user time.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> GetSystemTimes(<code>FILETIME&</code> lpIdleTime, <code>FILETIME&</code> lpKernelTime, <code>FILETIME&</code> lpUserTime)</summary><h3>Summary:</h3><p><a href="https://msdn.microsoft.com/en-us/library/ms724400(VS.85).aspx">https://msdn.microsoft.com/en-us/library/ms724400(VS.85).aspx</a>)</p><h3>Parameter:</h3><p><ul><li><code>lpIdleTime</code> - [out] The idle time.</li><li><code>lpKernelTime</code> - [out] The kernel time.</li><li><code>lpUserTime</code> - [out] The user time.</li></ul></p><hr /></details>
 
 ___
 # <code>Mem</code>
