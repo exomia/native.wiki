@@ -9,7 +9,7 @@ public class Exomia.Native.Timers.Timer
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Timer(`UInt32` delay, `EventType` eventType = Periodic)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Timers.Timer](Exomia.Native.Timers#timer) class.</p><h5>Parameter:</h5><p><ul><li><code>delay</code> - The delay.</li><li><code>eventType</code> - (Optional) Type of the event.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Timer(`UInt32` delay, `EventType` eventType = Periodic)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Timers.Timer](Exomia.Native.Timers#timer) class.</p><h3>Parameter:</h3><p><ul><li><code>delay</code> - The delay.</li><li><code>eventType</code> - (Optional) Type of the event.</li></ul></p><hr /></details>
 
 ___
 ## Events
