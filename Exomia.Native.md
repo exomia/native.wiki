@@ -54,8 +54,8 @@ public class Exomia.Native.String
 
 ## Constructors
 
-<details><summary><code>.ctor</code> String(`String` value)</summary><h3>Summary:</h3><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h3>Parameter:</h3><p><ul><li><code>value</code> - The managed string value.</li></ul></p><hr /></details>
-<details><summary><code>.ctor</code> String(`String` value, `Int32` offset, `Int32` length)</summary><h3>Summary:</h3><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h3>Parameter:</h3><p><ul><li><code>value</code> - The managed string value.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> value)</summary><h3>Summary:</h3><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h3>Parameter:</h3><p><ul><li><code>value</code> - The managed string value.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> value, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h3>Parameter:</h3><p><ul><li><code>value</code> - The managed string value.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
 
 ___
 ## Properties
