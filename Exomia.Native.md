@@ -10,8 +10,7 @@ Static Methods
 
 | Type | Name | Summary |
 | --- | --- | --- |
-| `Boolean` | <details><summary>CheckRemoteDebuggerPresent(`IntPtr` hProcess, `Boolean&` isDebuggerPresent)</summary><ul><li>hProcess - process handle.</li><li>isDebuggerPresent - [in,out] true if a native debugger is attached;
-                                             false otherwise.</li></ul></details> | detects if a native debugger is attached. |
+| `Boolean` | <details><summary>CheckRemoteDebuggerPresent(`IntPtr` hProcess, `Boolean&` isDebuggerPresent)</summary><ul><li>hProcess - process handle.</li><li>isDebuggerPresent - [in,out] true if a native debugger is attached;                                              false otherwise.</li></ul></details> | detects if a native debugger is attached. |
 
 
 ## `Diagnostic`
@@ -78,7 +77,6 @@ Methods
 
 | Type | Name | Summary |
 | --- | --- | --- |
-| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to
-                                     release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.String and optionally releases  the managed resources. |
+| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to                                      release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.String and optionally releases  the managed resources. |
 
 

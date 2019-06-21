@@ -25,8 +25,7 @@ Methods
 
 | Type | Name | Summary |
 | --- | --- | --- |
-| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to
-                                     release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.Timers.Timer and optionally  releases the managed resources. |
+| `void` | <details><summary>Dispose()</summary><ul><li>disposing - True to release both managed and unmanaged resources; false to                                      release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.Timers.Timer and optionally  releases the managed resources. |
 | `void` | Restart() | Restart the current timer instance. |
 | `void` | Start() | Start the current timer instance. |
 | `void` | Stop() | Stop the current timer instance (if any) |
