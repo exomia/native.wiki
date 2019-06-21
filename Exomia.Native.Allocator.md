@@ -1,4 +1,4 @@
-# `ByteArrayAllocator`
+# <code>ByteArrayAllocator</code>
 
 A byte array allocator. This class cannot be inherited.
 ```csharp
@@ -9,17 +9,17 @@ public class Exomia.Native.Allocator.ByteArrayAllocator
 
 ## Constructors
 
-<details><summary>`.ctor` ByteArrayAllocator(`Int32` size, `Byte` capacity = 64)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class.</p><h5>Parameter:</h5><p><ul><li>`size` - size.</li><li>`capacity` - (Optional) capacity.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ByteArrayAllocator(`Int32` size, `Byte` capacity = 64)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size.</li><li><code>capacity</code> - (Optional) capacity.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<details><summary>`Byte*` Allocate()</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
-<details><summary>`void` Free(`Byte*` ptr)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li>`ptr` - [in,out] ptr.</li></ul></p><hr /></details>
+<details><summary><code>Byte*</code> Allocate()</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<details><summary><code>void</code> Free(`Byte*` ptr)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li></ul></p><hr /></details>
 
 ___
-# `ByteArrayPool2Allocator`
+# <code>ByteArrayPool2Allocator</code>
 
 A byte array pool 2 allocator. This class cannot be inherited.
 ```csharp
@@ -30,17 +30,17 @@ public class Exomia.Native.Allocator.ByteArrayPool2Allocator
 
 ## Constructors
 
-<details><summary>`.ctor` ByteArrayPool2Allocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class.</p><h5>Parameter:</h5><p><ul><li>`bucketCapacity` - bucketCapacity.</li><li>`shift` - shift.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ByteArrayPool2Allocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class.</p><h5>Parameter:</h5><p><ul><li><code>bucketCapacity</code> - bucketCapacity.</li><li><code>shift</code> - shift.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<details><summary>`Byte*` Allocate(`Int32` size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li>`size` - size to allocate.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
-<details><summary>`void` Free(`Byte*` ptr, `Int32` size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li>`ptr` - [in,out] ptr.</li><li>`size` - size of ptr.</li></ul></p><hr /></details>
+<details><summary><code>Byte*</code> Allocate(`Int32` size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<details><summary><code>void</code> Free(`Byte*` ptr, `Int32` size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
 
 ___
-# `ByteArrayPoolAllocator`
+# <code>ByteArrayPoolAllocator</code>
 
 A byte array pool allocator. This class cannot be inherited.
 ```csharp
@@ -51,13 +51,13 @@ public class Exomia.Native.Allocator.ByteArrayPoolAllocator
 
 ## Constructors
 
-<details><summary>`.ctor` ByteArrayPoolAllocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class.</p><h5>Parameter:</h5><p><ul><li>`bucketCapacity` - bucketCapacity.</li><li>`shift` - shift.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ByteArrayPoolAllocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class.</p><h5>Parameter:</h5><p><ul><li><code>bucketCapacity</code> - bucketCapacity.</li><li><code>shift</code> - shift.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<details><summary>`Byte*` Allocate(`Int32` size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li>`size` - size to allocate.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
-<details><summary>`void` Free(`Byte*` ptr, `Int32` size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li>`ptr` - [in,out] ptr.</li><li>`size` - size of ptr.</li></ul></p><hr /></details>
+<details><summary><code>Byte*</code> Allocate(`Int32` size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<details><summary><code>void</code> Free(`Byte*` ptr, `Int32` size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
 
 ___

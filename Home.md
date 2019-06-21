@@ -2,22 +2,22 @@
 
 ## [Exomia.Native](Exomia.Native)
 
-- [`Debugger`](Exomia.Native#debugger)
-- [`Diagnostic`](Exomia.Native#diagnostic)
-- [`Mem`](Exomia.Native#mem)
-- [`String`](Exomia.Native#string)
+- [<code>Debugger</code>](Exomia.Native#debugger)
+- [<code>Diagnostic</code>](Exomia.Native#diagnostic)
+- [<code>Mem</code>](Exomia.Native#mem)
+- [<code>String</code>](Exomia.Native#string)
 
 ## [Exomia.Native.Allocator](Exomia.Native.Allocator)
 
-- [`ByteArrayAllocator`](Exomia.Native.Allocator#bytearrayallocator)
-- [`ByteArrayPool2Allocator`](Exomia.Native.Allocator#bytearraypool2allocator)
-- [`ByteArrayPoolAllocator`](Exomia.Native.Allocator#bytearraypoolallocator)
+- [<code>ByteArrayAllocator</code>](Exomia.Native.Allocator#bytearrayallocator)
+- [<code>ByteArrayPool2Allocator</code>](Exomia.Native.Allocator#bytearraypool2allocator)
+- [<code>ByteArrayPoolAllocator</code>](Exomia.Native.Allocator#bytearraypoolallocator)
 
 ## [Exomia.Native.Collections](Exomia.Native.Collections)
 
-- [`List2<T>`](Exomia.Native.Collections#list2t)
+- [<code>List2<T></code>](Exomia.Native.Collections#list2t)
 
 ## [Exomia.Native.Timers](Exomia.Native.Timers)
 
-- [`Timer`](Exomia.Native.Timers#timer)
+- [<code>Timer</code>](Exomia.Native.Timers#timer)
 
