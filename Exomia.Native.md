@@ -54,7 +54,7 @@ public class Exomia.Native.String
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> String(`String` value)<br />
+<details><summary><code>.ctor</code> String(`String` value)</summary><h3>Summary:</h3><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h5>Parameter:</h5><p><ul><li><code>value</code> - The managed string value.</li></ul></p><hr /></details>
 <details><summary><code>.ctor</code> String(`String` value, `Int32` offset, `Int32` length)</summary><h3>Summary:</h3><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h5>Parameter:</h5><p><ul><li><code>value</code> - The managed string value.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
 
 ___
