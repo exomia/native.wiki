@@ -1,4 +1,4 @@
-## `ByteArrayAllocator`
+# `ByteArrayAllocator`
 
 A byte array allocator. This class cannot be inherited.
 ```csharp
@@ -7,23 +7,19 @@ public class Exomia.Native.Allocator.ByteArrayAllocator
 
 ```
 
-Constructors
+### Constructors
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `.ctor` | <details><summary>ByteArrayAllocator(`Int32` size, `Byte` capacity = 64)</summary><br />Parameters:<ul><li>`size` - size.</li><li>`capacity` - (Optional) capacity.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class. |
+<details><summary>`.ctor` ByteArrayAllocator(`Int32` size, `Byte` capacity = 64)</summary><h5>Summary:</h5><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class.</p><h5>Parameter:</h5><p><ul><li>`size` - size.</li><li>`capacity` - (Optional) capacity.</li></ul></p><hr /></details>
 
+___
+### Methods
 
-Methods
+<details><summary>`Byte*` Allocate()</summary><h5>Summary:</h5><p>Allocate a new byte array.</p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
+<details><summary>`void` Free(`Byte*` ptr)</summary><h5>Summary:</h5><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li>`ptr` - [in,out] ptr.</li></ul></p><hr /></details>
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Byte*` | Allocate() | Allocate a new byte array. |
-| `void` | <details><summary>Dispose()</summary><br />Parameter:<ul><li>`disposing` - True to release both managed and unmanaged resources; false to<br />                release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.Allocator.ByteArrayAllocator  and optionally releases the managed resources. |
-| `void` | <details><summary>Free(`Byte*` ptr)</summary><br />Parameter:<ul><li>`ptr` - [in,out] ptr.</li></ul></details> | free a byte array. |
-
-
-## `ByteArrayPool2Allocator`
+___
+# `ByteArrayPool2Allocator`
 
 A byte array pool 2 allocator. This class cannot be inherited.
 ```csharp
@@ -32,23 +28,19 @@ public class Exomia.Native.Allocator.ByteArrayPool2Allocator
 
 ```
 
-Constructors
+### Constructors
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `.ctor` | <details><summary>ByteArrayPool2Allocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><br />Parameters:<ul><li>`bucketCapacity` - bucketCapacity.</li><li>`shift` - shift.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class. |
+<details><summary>`.ctor` ByteArrayPool2Allocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><h5>Summary:</h5><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class.</p><h5>Parameter:</h5><p><ul><li>`bucketCapacity` - bucketCapacity.</li><li>`shift` - shift.</li></ul></p><hr /></details>
 
+___
+### Methods
 
-Methods
+<details><summary>`Byte*` Allocate(`Int32` size)</summary><h5>Summary:</h5><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li>`size` - size to allocate.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
+<details><summary>`void` Free(`Byte*` ptr, `Int32` size)</summary><h5>Summary:</h5><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li>`ptr` - [in,out] ptr.</li><li>`size` - size of ptr.</li></ul></p><hr /></details>
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Byte*` | <details><summary>Allocate(`Int32` size)</summary><br />Parameter:<ul><li>`size` - size to allocate.</li></ul></details> | Allocate a new byte array. |
-| `void` | <details><summary>Dispose()</summary><br />Parameter:<ul><li>`disposing` - True to release both managed and unmanaged resources; false to<br />                release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPool2Allocator and optionally releases the managed  resources. |
-| `void` | <details><summary>Free(`Byte*` ptr, `Int32` size)</summary><br />Parameters:<ul><li>`ptr` - [in,out] ptr.</li><li>`size` - size of ptr.</li></ul></details> | free a byte array. |
-
-
-## `ByteArrayPoolAllocator`
+___
+# `ByteArrayPoolAllocator`
 
 A byte array pool allocator. This class cannot be inherited.
 ```csharp
@@ -57,19 +49,15 @@ public class Exomia.Native.Allocator.ByteArrayPoolAllocator
 
 ```
 
-Constructors
+### Constructors
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `.ctor` | <details><summary>ByteArrayPoolAllocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><br />Parameters:<ul><li>`bucketCapacity` - bucketCapacity.</li><li>`shift` - shift.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class. |
+<details><summary>`.ctor` ByteArrayPoolAllocator(`Byte[]` bucketCapacity, `Int32` shift)</summary><h5>Summary:</h5><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class.</p><h5>Parameter:</h5><p><ul><li>`bucketCapacity` - bucketCapacity.</li><li>`shift` - shift.</li></ul></p><hr /></details>
 
+___
+### Methods
 
-Methods
+<details><summary>`Byte*` Allocate(`Int32` size)</summary><h5>Summary:</h5><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li>`size` - size to allocate.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
+<details><summary>`void` Free(`Byte*` ptr, `Int32` size)</summary><h5>Summary:</h5><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li>`ptr` - [in,out] ptr.</li><li>`size` - size of ptr.</li></ul></p><hr /></details>
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Byte*` | <details><summary>Allocate(`Int32` size)</summary><br />Parameter:<ul><li>`size` - size to allocate.</li></ul></details> | Allocate a new byte array. |
-| `void` | <details><summary>Dispose()</summary><br />Parameter:<ul><li>`disposing` - True to release both managed and unmanaged resources; false to<br />                release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the  Exomia.Native.Allocator.ByteArrayPoolAllocator and optionally releases the managed  resources. |
-| `void` | <details><summary>Free(`Byte*` ptr, `Int32` size)</summary><br />Parameters:<ul><li>`ptr` - [in,out] ptr.</li><li>`size` - size of ptr.</li></ul></details> | free a byte array. |
-
-
+___

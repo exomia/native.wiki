@@ -1,4 +1,4 @@
-## `Debugger`
+# `Debugger`
 
 Debugger utils.
 ```csharp
@@ -6,14 +6,12 @@ public static class Exomia.Native.Debugger
 
 ```
 
-Static Methods
+### Static Methods
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Boolean` | <details><summary>CheckRemoteDebuggerPresent(`IntPtr` hProcess, `Boolean&` isDebuggerPresent)</summary><br />Parameters:<ul><li>`hProcess` - process handle.</li><li>`isDebuggerPresent` - [in,out] true if a native debugger is attached;<br />                                             false otherwise.</li></ul></details> | detects if a native debugger is attached. |
+<details><summary>`Boolean` CheckRemoteDebuggerPresent(`IntPtr` hProcess, `Boolean&` isDebuggerPresent)</summary><h5>Summary:</h5><p>detects if a native debugger is attached.</p><h5>Parameter:</h5><p><ul><li>`hProcess` - process handle.</li><li>`isDebuggerPresent` - [in,out] true if a native debugger is attached;                                              false otherwise.</li></ul></p><hr /></details>
 
-
-## `Diagnostic`
+___
+# `Diagnostic`
 
 A diagnostic.
 ```csharp
@@ -21,14 +19,12 @@ public static class Exomia.Native.Diagnostic
 
 ```
 
-Static Methods
+### Static Methods
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Boolean` | <details><summary>GetSystemTimes(`FILETIME&` lpIdleTime, `FILETIME&` lpKernelTime, `FILETIME&` lpUserTime)</summary><br />Parameters:<ul><li>`lpIdleTime` - [out] The idle time.</li><li>`lpKernelTime` - [out] The kernel time.</li><li>`lpUserTime` - [out] The user time.</li></ul></details> | &lt;see href="&gt;https://msdn.microsoft.com/en-us/library/ms724400(VS.85).aspx" /&gt; |
+<details><summary>`Boolean` GetSystemTimes(`FILETIME&` lpIdleTime, `FILETIME&` lpKernelTime, `FILETIME&` lpUserTime)</summary><h5>Summary:</h5><p>&lt;see href="&gt;https://msdn.microsoft.com/en-us/library/ms724400(VS.85).aspx" /&gt;</p><h5>Parameter:</h5><p><ul><li>`lpIdleTime` - [out] The idle time.</li><li>`lpKernelTime` - [out] The kernel time.</li><li>`lpUserTime` - [out] The user time.</li></ul></p><hr /></details>
 
-
-## `Mem`
+___
+# `Mem`
 
 Memory utils.
 ```csharp
@@ -36,20 +32,18 @@ public static class Exomia.Native.Mem
 
 ```
 
-Static Methods
+### Static Methods
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Int32` | <details><summary>Cmp(`Void*` ptr1, `Void*` ptr2, `Int32` count)</summary><br />Parameters:<ul><li>`ptr1` - [in,out] ptr b1.</li><li>`ptr2` - [in,out] ptr 2.</li><li>`count` - bytes to compare.</li></ul></details> | memcmp call Sets the first num bytes of the block of memory pointed by ptr to the  specified value (interpreted as an unsigned char). |
-| `void` | <details><summary>Cpy(`Void*` dest, `Void*` src, `UInt64` count)</summary><br />Parameters:<ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></details> | memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination. |
-| `void` | <details><summary>Cpy(`IntPtr` dest, `IntPtr` src, `UInt64` count)</summary><br />Parameters:<ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></details> | memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination. |
-| `void` | <details><summary>Cpy(`Void*` dest, `Void*` src, `Int32` count)</summary><br />Parameters:<ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></details> | memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination. |
-| `void` | <details><summary>Cpy(`IntPtr` dest, `IntPtr` src, `Int32` count)</summary><br />Parameters:<ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></details> | memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination. |
-| `IntPtr` | <details><summary>Set(`IntPtr` dest, `Int32` value, `Int32` count)</summary><br />Parameters:<ul><li>`dest` - destination addr.</li><li>`value` - value to be set.</li><li>`count` - count of bytes.</li></ul></details> | memset call Sets the first num bytes of the block of memory pointed by ptr to the  specified value (interpreted as an unsigned char). |
-| `Void*` | <details><summary>Set(`Void*` dest, `Int32` value, `Int32` count)</summary><br />Parameters:<ul><li>`dest` - destination addr.</li><li>`value` - value to be set.</li><li>`count` - count of bytes.</li></ul></details> | memset call Sets the first num bytes of the block of memory pointed by ptr to the  specified value (interpreted as an unsigned char). |
+<details><summary>`Int32` Cmp(`Void*` ptr1, `Void*` ptr2, `Int32` count)</summary><h5>Summary:</h5><p>memcmp call Sets the first num bytes of the block of memory pointed by ptr to the  specified value (interpreted as an unsigned char).</p><h5>Parameter:</h5><p><ul><li>`ptr1` - [in,out] ptr b1.</li><li>`ptr2` - [in,out] ptr 2.</li><li>`count` - bytes to compare.</li></ul></p><hr /></details>
+<details><summary>`void` Cpy(`Void*` dest, `Void*` src, `UInt64` count)</summary><h5>Summary:</h5><p>memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination.</p><h5>Parameter:</h5><p><ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></p><hr /></details>
+<details><summary>`void` Cpy(`IntPtr` dest, `IntPtr` src, `UInt64` count)</summary><h5>Summary:</h5><p>memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination.</p><h5>Parameter:</h5><p><ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></p><hr /></details>
+<details><summary>`void` Cpy(`Void*` dest, `Void*` src, `Int32` count)</summary><h5>Summary:</h5><p>memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination.</p><h5>Parameter:</h5><p><ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></p><hr /></details>
+<details><summary>`void` Cpy(`IntPtr` dest, `IntPtr` src, `Int32` count)</summary><h5>Summary:</h5><p>memcpy call Copies the values of num bytes from the location pointed to by source  directly to the memory block pointed to by destination.</p><h5>Parameter:</h5><p><ul><li>`dest` - [in,out] destination ptr.</li><li>`src` - [in,out] source ptr.</li><li>`count` - count of bytes to copy.</li></ul></p><hr /></details>
+<details><summary>`IntPtr` Set(`IntPtr` dest, `Int32` value, `Int32` count)</summary><h5>Summary:</h5><p>memset call Sets the first num bytes of the block of memory pointed by ptr to the  specified value (interpreted as an unsigned char).</p><h5>Parameter:</h5><p><ul><li>`dest` - destination addr.</li><li>`value` - value to be set.</li><li>`count` - count of bytes.</li></ul></p><hr /></details>
+<details><summary>`Void*` Set(`Void*` dest, `Int32` value, `Int32` count)</summary><h5>Summary:</h5><p>memset call Sets the first num bytes of the block of memory pointed by ptr to the  specified value (interpreted as an unsigned char).</p><h5>Parameter:</h5><p><ul><li>`dest` - destination addr.</li><li>`value` - value to be set.</li><li>`count` - count of bytes.</li></ul></p><hr /></details>
 
-
-## `String`
+___
+# `String`
 
 native String class.
 ```csharp
@@ -58,25 +52,19 @@ public class Exomia.Native.String
 
 ```
 
-Constructors
+### Constructors
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `.ctor` | String(`String` value) |  |
-| `.ctor` | String(`String` value, `Int32` offset, `Int32` length) |  |
+&nbsp;&nbsp;&nbsp;&nbsp;`.ctor` String(`String` value)<br />
+<details><summary>`.ctor` String(`String` value, `Int32` offset, `Int32` length)</summary><h5>Summary:</h5><p>Initializes a new instance of the `Exomia.Network.Native.String` class.</p><h5>Parameter:</h5><p><ul><li>`value` - The managed string value.</li><li>`offset` - The offset.</li><li>`length` - The length.</li></ul></p><hr /></details>
 
+___
+### Properties
 
-Properties
+<details><summary>`Int32` Length</summary><h5>Summary:</h5><p>return the length of the current string.</p><hr /></details>
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `Int32` | Length | return the length of the current string. |
+___
+### Methods
 
+&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
 
-Methods
-
-| Type | Name | Summary |
-| --- | --- | --- |
-| `void` | <details><summary>Dispose()</summary><br />Parameter:<ul><li>`disposing` - True to release both managed and unmanaged resources; false to<br />                                     release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.String and optionally releases  the managed resources. |
-
-
+___

@@ -1,4 +1,4 @@
-## `Timer`
+# `Timer`
 
 A timer. This class cannot be inherited.
 ```csharp
@@ -7,27 +7,21 @@ public class Exomia.Native.Timers.Timer
 
 ```
 
-Constructors
+### Constructors
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `.ctor` | <details><summary>Timer(`UInt32` delay, `EventType` eventType = Periodic)</summary><br />Parameters:<ul><li>`delay` - The delay.</li><li>`eventType` - (Optional) Type of the event.</li></ul></details> | Initializes a new instance of the [Exomia.Native.Timers.Timer](Exomia.Native.Timers#timer) class. |
+<details><summary>`.ctor` Timer(`UInt32` delay, `EventType` eventType = Periodic)</summary><h5>Summary:</h5><p>Initializes a new instance of the [Exomia.Native.Timers.Timer](Exomia.Native.Timers#timer) class.</p><h5>Parameter:</h5><p><ul><li>`delay` - The delay.</li><li>`eventType` - (Optional) Type of the event.</li></ul></p><hr /></details>
 
+___
+### Events
 
-Events
+<details><summary>`ElapsedEventHandler` Elapsed</summary><h5>Summary:</h5><p>Occurs when the interval elapses.</p><hr /></details>
 
-| Type | Name | Summary |
-| --- | --- | --- |
-| `ElapsedEventHandler` | Elapsed | Occurs when the interval elapses. |
+___
+### Methods
 
+&nbsp;&nbsp;&nbsp;&nbsp;`void` Dispose()<br />
+<details><summary>`void` Restart()</summary><h5>Summary:</h5><p>Restart the current timer instance.</p><hr /></details>
+<details><summary>`void` Start()</summary><h5>Summary:</h5><p>Start the current timer instance.</p><hr /></details>
+<details><summary>`void` Stop()</summary><h5>Summary:</h5><p>Stop the current timer instance (if any)</p><hr /></details>
 
-Methods
-
-| Type | Name | Summary |
-| --- | --- | --- |
-| `void` | <details><summary>Dispose()</summary><br />Parameter:<ul><li>`disposing` - True to release both managed and unmanaged resources; false to<br />                                     release only unmanaged resources.</li></ul></details> | Releases the unmanaged resources used by the Exomia.Native.Timers.Timer and optionally  releases the managed resources. |
-| `void` | Restart() | Restart the current timer instance. |
-| `void` | Start() | Start the current timer instance. |
-| `void` | Stop() | Stop the current timer instance (if any) |
-
-
+___
