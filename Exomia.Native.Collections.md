@@ -8,9 +8,9 @@ public class Exomia.Native.Collections.List2<T>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class.</p><hr /></details>
-<details><summary><code>.ctor</code> .ctor(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
-<details><summary><code>.ctor</code> .ctor(<code>IEnumerable<T></code> collection)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class.</p><h3>Parameter:</h3><p><ul><li><code>collection</code> - The collection.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> List2`1()</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class.</p><hr /></details>
+<details><summary><code>.ctor</code> List2`1(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> List2`1(<code>IEnumerable<T></code> collection)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class.</p><h3>Parameter:</h3><p><ul><li><code>collection</code> - The collection.</li></ul></p><hr /></details>
 
 ___
 ## Properties

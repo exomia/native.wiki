@@ -9,7 +9,7 @@ public class Exomia.Native.Allocator.ByteArrayAllocator
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>Int32</code> size, <code>Byte</code> capacity = 64)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayAllocator](Exomia.Native.Allocator#bytearrayallocator) class.</p><h3>Parameter:</h3><p><ul><li><code>size</code> - size.</li><li><code>capacity</code> - (Optional) capacity.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ByteArrayAllocator(<code>Int32</code> size, <code>Byte</code> capacity = 64)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Native.Allocator#bytearrayallocator">Exomia.Native.Allocator.ByteArrayAllocator</a> class.</p><h3>Parameter:</h3><p><ul><li><code>size</code> - size.</li><li><code>capacity</code> - (Optional) capacity.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -30,7 +30,7 @@ public class Exomia.Native.Allocator.ByteArrayPool2Allocator
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>Byte[]</code> bucketCapacity, <code>Int32</code> shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPool2Allocator](Exomia.Native.Allocator#bytearraypool2allocator) class.</p><h3>Parameter:</h3><p><ul><li><code>bucketCapacity</code> - bucketCapacity.</li><li><code>shift</code> - shift.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ByteArrayPool2Allocator(<code>Byte[]</code> bucketCapacity, <code>Int32</code> shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Native.Allocator#bytearraypool2allocator">Exomia.Native.Allocator.ByteArrayPool2Allocator</a> class.</p><h3>Parameter:</h3><p><ul><li><code>bucketCapacity</code> - bucketCapacity.</li><li><code>shift</code> - shift.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -51,7 +51,7 @@ public class Exomia.Native.Allocator.ByteArrayPoolAllocator
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>Byte[]</code> bucketCapacity, <code>Int32</code> shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Native.Allocator.ByteArrayPoolAllocator](Exomia.Native.Allocator#bytearraypoolallocator) class.</p><h3>Parameter:</h3><p><ul><li><code>bucketCapacity</code> - bucketCapacity.</li><li><code>shift</code> - shift.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ByteArrayPoolAllocator(<code>Byte[]</code> bucketCapacity, <code>Int32</code> shift)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Native.Allocator#bytearraypoolallocator">Exomia.Native.Allocator.ByteArrayPoolAllocator</a> class.</p><h3>Parameter:</h3><p><ul><li><code>bucketCapacity</code> - bucketCapacity.</li><li><code>shift</code> - shift.</li></ul></p><hr /></details>
 
 ___
 ## Methods
