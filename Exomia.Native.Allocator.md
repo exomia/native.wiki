@@ -16,7 +16,7 @@ ___
 
 <details><summary><code>Byte*</code> Allocate()</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><hr /></details>
 &nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
-<details><summary><code>void</code> Free(`Byte*` ptr)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Free(<code>Byte*</code> ptr)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li></ul></p><hr /></details>
 
 ___
 # <code>ByteArrayPool2Allocator</code>
@@ -35,9 +35,9 @@ public class Exomia.Native.Allocator.ByteArrayPool2Allocator
 ___
 ## Methods
 
-<details><summary><code>Byte*</code> Allocate(`Int32` size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
+<details><summary><code>Byte*</code> Allocate(<code>Int32</code> size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
 &nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
-<details><summary><code>void</code> Free(`Byte*` ptr, `Int32` size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Free(<code>Byte*</code> ptr, <code>Int32</code> size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
 
 ___
 # <code>ByteArrayPoolAllocator</code>
@@ -56,8 +56,8 @@ public class Exomia.Native.Allocator.ByteArrayPoolAllocator
 ___
 ## Methods
 
-<details><summary><code>Byte*</code> Allocate(`Int32` size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
+<details><summary><code>Byte*</code> Allocate(<code>Int32</code> size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h5>Parameter:</h5><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
 &nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
-<details><summary><code>void</code> Free(`Byte*` ptr, `Int32` size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Free(<code>Byte*</code> ptr, <code>Int32</code> size)</summary><h3>Summary:</h3><p>free a byte array.</p><h5>Parameter:</h5><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
 
 ___
