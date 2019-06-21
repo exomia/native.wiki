@@ -58,6 +58,14 @@ public class Exomia.Native.String
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | String(`String` value) |  | 
+| `.ctor` | String(`String` value, `Int32` offset, `Int32` length) |  | 
+
+
 Properties
 
 | Type | Name | Summary | 
@@ -70,6 +78,5 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `void` | Dispose() | Releases the unmanaged resources used by the Exomia.Native.String and optionally releases  the managed resources. | 
-| `void` | Finalize() |  | 
 
 

@@ -6,6 +6,15 @@ public class Exomia.Native.Collections.List2<T>
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | List2`1() | Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class. | 
+| `.ctor` | List2`1(`Int32` capacity) | Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class. | 
+| `.ctor` | List2`1(`IEnumerable<T>` collection) | Initializes a new instance of the &lt;see cref="List2&lt;T&gt;"/&gt; class. | 
+
+
 Properties
 
 | Type | Name | Summary | 
