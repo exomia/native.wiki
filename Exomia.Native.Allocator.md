@@ -15,7 +15,7 @@ ___
 ## Methods
 
 <details><summary><code>Byte*</code> Allocate()</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> Free(<code>Byte*</code> ptr)</summary><h3>Summary:</h3><p>free a byte array.</p><h3>Parameter:</h3><p><ul><li><code>ptr</code> - [in,out] ptr.</li></ul></p><hr /></details>
 
 ___
@@ -36,7 +36,7 @@ ___
 ## Methods
 
 <details><summary><code>Byte*</code> Allocate(<code>Int32</code> size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h3>Parameter:</h3><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> Free(<code>Byte*</code> ptr, <code>Int32</code> size)</summary><h3>Summary:</h3><p>free a byte array.</p><h3>Parameter:</h3><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
 
 ___
@@ -57,7 +57,7 @@ ___
 ## Methods
 
 <details><summary><code>Byte*</code> Allocate(<code>Int32</code> size)</summary><h3>Summary:</h3><p>Allocate a new byte array.</p><h3>Parameter:</h3><p><ul><li><code>size</code> - size to allocate.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> Free(<code>Byte*</code> ptr, <code>Int32</code> size)</summary><h3>Summary:</h3><p>free a byte array.</p><h3>Parameter:</h3><p><ul><li><code>ptr</code> - [in,out] ptr.</li><li><code>size</code> - size of ptr.</li></ul></p><hr /></details>
 
 ___

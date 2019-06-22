@@ -65,6 +65,6 @@ ___
 ___
 ## Methods
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 
 ___
